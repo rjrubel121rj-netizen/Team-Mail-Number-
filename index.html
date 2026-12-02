@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
 <head>
-  <meta name="google-site-verification" content="olxeoWyoTuntAMvCwam0I7piU9ahUxG8MFiyd4X3Lyg" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Team Mail 📬 &amp; Team Number — Virtual Numbers &amp; E-mail Verification</title>
@@ -270,7 +269,7 @@
         </div>
         <div class="glass-sub p-3.5 rounded-xl">
           <div class="text-xs font-extrabold text-emeraldLux-400 mb-1">2. Add Funds via Official Channel</div>
-          <p class="text-xs text-slate-300 leading-relaxed">Tap + Add funds, select Binance, bKash, Nagad, or Rocket, copy the official UID or number, and submit a valid TrxID.</p>
+          <p class="text-xs text-slate-300 leading-relaxed">Tap + Add funds, select Binance ($1), bKash (120 BDT), Nagad (120 BDT), or Rocket (120 BDT), copy the official UID or number, and submit a valid TrxID.</p>
         </div>
         <div class="glass-sub p-3.5 rounded-xl">
           <div class="text-xs font-extrabold text-indigoLux-400 mb-1">3. Choose Country &amp; Buy</div>
@@ -292,7 +291,7 @@
         </button>
         <div class="accordion-content bg-obsidian-950/60">
           <p class="px-4 py-3 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/70">
-            Payments are accepted exclusively through Binance (UID: 824939921), bKash (01907213466), Nagad (01907213466), and Rocket (01311311085). Client-side balance never self-credits without verification.
+            Payments are accepted exclusively through Binance (UID: 824939921 • Min $1), bKash (01907213466 • Min 120 BDT), Nagad (01907213466 • Min 120 BDT), and Rocket (01311311085 • Min 120 BDT). Client-side balance never self-credits without verification.
           </p>
         </div>
       </div>
@@ -347,7 +346,7 @@
       <div class="bg-gradient-to-r from-obsidian-800 via-indigoLux-600/30 to-obsidian-800 border-b border-slate-700/80 text-white px-4 py-3.5 flex items-center justify-between gap-2 shrink-0">
         <div>
           <h2 id="deposit-modal-title" class="text-sm sm:text-base font-extrabold text-gold-400">Add Funds — Official Deposit</h2>
-          <p class="text-[11px] sm:text-xs text-slate-300">Select Binance, bKash, Nagad, or Rocket, copy account &amp; submit TrxID</p>
+          <p class="text-[11px] sm:text-xs text-slate-300">Select Binance ($1), bKash (120 BDT), Nagad (120 BDT), or Rocket (120 BDT)</p>
         </div>
         <button type="button" data-action="close-deposit" aria-label="Close deposit modal" class="w-8 h-8 rounded-xl bg-obsidian-900/90 hover:bg-obsidian-700 border border-slate-700 flex items-center justify-center font-bold text-sm transition cursor-pointer">✕</button>
       </div>
@@ -372,27 +371,20 @@
             </button>
           </div>
           <p id="active-method-note" class="text-[11px] text-slate-300 leading-relaxed">
-            Send exact amount to Binance UID 824939921 and enter your valid transaction ID below.
+            Send exact amount ($1 USD) to Binance UID 824939921 and enter your valid transaction ID below.
           </p>
         </div>
 
-        <!-- Deposit Amount Chips & Custom USD Input -->
+        <!-- Deposit Amount Chips & Custom Input -->
         <div class="space-y-2">
           <div class="flex items-center justify-between gap-2">
-            <label class="text-xs font-extrabold text-slate-200 uppercase tracking-wide">2. Select Amount (USD)</label>
+            <label id="deposit-amount-section-label" class="text-xs font-extrabold text-slate-200 uppercase tracking-wide">2. Select Amount (USD)</label>
             <span class="text-[11px] font-mono text-gold-400">Balance remains 0.00 $</span>
           </div>
-          <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5" id="amount-chips">
-            <button type="button" data-action="select-amount-chip" data-amount="4" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400">$4</button>
-            <button type="button" data-action="select-amount-chip" data-amount="10" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-gold-500 text-obsidian-950 border-gold-400">$10</button>
-            <button type="button" data-action="select-amount-chip" data-amount="25" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400">$25</button>
-            <button type="button" data-action="select-amount-chip" data-amount="50" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400">$50</button>
-            <button type="button" data-action="select-amount-chip" data-amount="100" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400">$100</button>
-            <button type="button" data-action="select-amount-chip" data-amount="125" class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400">$125</button>
-          </div>
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5" id="amount-chips"></div>
           <div>
-            <label for="deposit-amount-input" class="block text-[11px] font-semibold text-slate-400 mb-1">Custom Amount ($ USD)</label>
-            <input id="deposit-amount-input" type="number" min="1" max="10000" step="0.01" value="10" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-slate-700 focus:border-gold-400 focus:outline-none font-mono text-sm text-white" />
+            <label id="deposit-custom-amount-label" for="deposit-amount-input" class="block text-[11px] font-semibold text-slate-400 mb-1">Custom Amount ($ USD)</label>
+            <input id="deposit-amount-input" type="number" min="1" max="10000" step="0.01" value="1" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-slate-700 focus:border-gold-400 focus:outline-none font-mono text-sm text-white" />
           </div>
         </div>
 
@@ -705,7 +697,7 @@
         { id: 'fj', name: 'Fiji', region: 'Oceania', code: '+679', flag: '🇫🇯', rank: 'Bronze', stock: '940 available', price: 0.046, routes: ['FJ Standard', 'Backup Route'] },
       ];
 
-      // Official deposit channels: Binance, bKash, Nagad, Rocket
+      // Official deposit channels: Binance ($1 USD), bKash (120 BDT), Nagad (120 BDT), Rocket (120 BDT)
       const PAYMENT_METHODS = {
         binance: {
           id: 'binance',
@@ -714,9 +706,16 @@
           badgeStyle: 'bg-gold-400 text-obsidian-950',
           accountLabel: 'Binance UID',
           accountValue: '824939921',
+          currencyCode: 'USD',
+          currencySymbol: '$',
+          defaultAmount: 1,
+          minAmount: 1,
+          maxAmount: 10000,
+          stepAmount: '0.01',
+          chips: [1, 5, 10, 25, 50, 100],
           sampleTrx: 'TXN9847210B',
           hint: 'Binance TrxID / Order ref: 8–16 alphanumeric characters (e.g., TXN9847210B). Random text is rejected.',
-          note: 'Send exact amount to Binance UID 824939921 and enter a valid transaction reference below.',
+          note: 'Send exact amount ($1 USD) to Binance UID 824939921 and enter a valid transaction reference below.',
         },
         bkash: {
           id: 'bkash',
@@ -725,9 +724,16 @@
           badgeStyle: 'bg-pink-600 text-white',
           accountLabel: 'bKash Number',
           accountValue: '01907213466',
+          currencyCode: 'BDT',
+          currencySymbol: '৳',
+          defaultAmount: 120,
+          minAmount: 120,
+          maxAmount: 500000,
+          stepAmount: '1',
+          chips: [120, 500, 1000, 2500, 5000, 10000],
           sampleTrx: 'BKS8H4K29M',
           hint: 'bKash TrxID: 8–12 uppercase letters & digits (e.g., BKS8H4K29M). Random words or symbols are rejected.',
-          note: 'Send payment to bKash 01907213466 and enter the exact bKash TrxID for verification.',
+          note: 'Send payment (120 BDT) to bKash 01907213466 and enter the exact bKash TrxID for verification.',
         },
         nagad: {
           id: 'nagad',
@@ -736,9 +742,16 @@
           badgeStyle: 'bg-orange-500 text-white',
           accountLabel: 'Nagad Number',
           accountValue: '01907213466',
+          currencyCode: 'BDT',
+          currencySymbol: '৳',
+          defaultAmount: 120,
+          minAmount: 120,
+          maxAmount: 500000,
+          stepAmount: '1',
+          chips: [120, 500, 1000, 2500, 5000, 10000],
           sampleTrx: 'NGD7492018A',
           hint: 'Nagad TrxID: 8–14 alphanumeric characters (e.g., NGD7492018A). Random gibberish is rejected.',
-          note: 'Send payment to Nagad 01907213466 and submit your valid Nagad TrxID below.',
+          note: 'Send payment (120 BDT) to Nagad 01907213466 and submit your valid Nagad TrxID below.',
         },
         rocket: {
           id: 'rocket',
@@ -747,9 +760,16 @@
           badgeStyle: 'bg-indigoLux-600 text-white',
           accountLabel: 'Rocket Number',
           accountValue: '01311311085',
+          currencyCode: 'BDT',
+          currencySymbol: '৳',
+          defaultAmount: 120,
+          minAmount: 120,
+          maxAmount: 500000,
+          stepAmount: '1',
+          chips: [120, 500, 1000, 2500, 5000, 10000],
           sampleTrx: 'RKT58291047',
           hint: 'Rocket TrxID: 8–14 alphanumeric characters (e.g., RKT58291047). Invalid strings are rejected.',
-          note: 'Send payment to Rocket 01311311085 and submit your valid Rocket TrxID below.',
+          note: 'Send payment (120 BDT) to Rocket 01311311085 and submit your valid Rocket TrxID below.',
         },
       };
 
@@ -784,7 +804,7 @@
         rank: 'All',
         countrySearch: '',
         depositMethod: 'binance',
-        depositAmount: 10,
+        depositAmount: 1,
         submittedTrxSet: new Set(),
         receipts: [],
         authMode: 'login',
@@ -1074,6 +1094,10 @@
         const valueEl = document.getElementById('active-method-value');
         const noteEl = document.getElementById('active-method-note');
         const hintEl = document.getElementById('trxid-format-hint');
+        const sectionLabelEl = document.getElementById('deposit-amount-section-label');
+        const customLabelEl = document.getElementById('deposit-custom-amount-label');
+        const chipsWrap = document.getElementById('amount-chips');
+        const amtInput = document.getElementById('deposit-amount-input');
 
         const active = PAYMENT_METHODS[state.depositMethod] || PAYMENT_METHODS.binance;
 
@@ -1100,16 +1124,33 @@
         if (noteEl) noteEl.textContent = active.note;
         if (hintEl) hintEl.textContent = active.hint;
 
-        const chips = document.querySelectorAll('.amount-chip');
-        chips.forEach(function (chip) {
-          const chipVal = Number(chip.getAttribute('data-amount'));
-          const activeChip = Number(state.depositAmount) === chipVal;
-          chip.className =
-            'amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer ' +
-            (activeChip
-              ? 'bg-gold-500 text-obsidian-950 border-gold-400'
-              : 'bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400');
-        });
+        if (sectionLabelEl) {
+          sectionLabelEl.textContent = '2. Select Amount (' + active.currencyCode + ')';
+        }
+        if (customLabelEl) {
+          customLabelEl.textContent = 'Custom Amount (' + active.currencySymbol + ' ' + active.currencyCode + ' • Min ' + active.currencySymbol + active.minAmount + ')';
+        }
+        if (amtInput) {
+          amtInput.min = String(active.minAmount);
+          amtInput.max = String(active.maxAmount);
+          amtInput.step = active.stepAmount;
+          amtInput.value = String(state.depositAmount);
+        }
+
+        if (chipsWrap) {
+          chipsWrap.innerHTML = active.chips.map(function (chipVal) {
+            const activeChip = Number(state.depositAmount) === Number(chipVal);
+            return (
+              '<button type="button" data-action="select-amount-chip" data-amount="' + escapeHtml(chipVal) + '" ' +
+              'class="amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer ' +
+              (activeChip
+                ? 'bg-gold-500 text-obsidian-950 border-gold-400'
+                : 'bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400') + '">' +
+              escapeHtml(active.currencySymbol + chipVal) +
+              '</button>'
+            );
+          }).join('');
+        }
       }
 
       function renderReceipts() {
@@ -1129,7 +1170,7 @@
           return (
             '<div class="p-3 rounded-xl bg-gold-500/10 border border-gold-400/30 flex items-center justify-between gap-2 text-xs">' +
             '<div class="min-w-0">' +
-            '<div class="font-bold text-white">' + escapeHtml(r.methodName) + ' • <span class="font-mono text-emeraldLux-400">$' + escapeHtml(r.amount) + '</span></div>' +
+            '<div class="font-bold text-white">' + escapeHtml(r.methodName) + ' • <span class="font-mono text-emeraldLux-400">' + escapeHtml(r.displayAmount) + '</span></div>' +
             '<div class="font-mono text-[11px] text-slate-300 truncate">TrxID: ' + escapeHtml(r.trxId) + '</div>' +
             '</div>' +
             '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-gold-500/20 text-gold-400 border border-gold-400/40 shrink-0">Pending Review</span>' +
@@ -1667,6 +1708,7 @@
             const methodKey = actionEl.getAttribute('data-method');
             if (methodKey && PAYMENT_METHODS[methodKey]) {
               state.depositMethod = methodKey;
+              state.depositAmount = PAYMENT_METHODS[methodKey].defaultAmount;
               clearTrxError();
               renderDepositModal();
               const detailsBox = document.getElementById('selected-method-details');
@@ -1740,7 +1782,16 @@
             const val = Number(amtInput.value);
             if (!Number.isNaN(val) && val > 0) {
               state.depositAmount = val;
-              renderDepositModal();
+              const chips = document.querySelectorAll('.amount-chip');
+              chips.forEach(function (chip) {
+                const chipVal = Number(chip.getAttribute('data-amount'));
+                const activeChip = Number(state.depositAmount) === chipVal;
+                chip.className =
+                  'amount-chip py-2 rounded-xl text-xs font-mono font-bold border transition cursor-pointer ' +
+                  (activeChip
+                    ? 'bg-gold-500 text-obsidian-950 border-gold-400'
+                    : 'bg-obsidian-800 text-slate-300 border-slate-700 hover:border-gold-400');
+              });
             }
           });
         }
@@ -1756,14 +1807,20 @@
             event.preventDefault();
             clearTrxError();
 
+            const activeMethod = PAYMENT_METHODS[state.depositMethod] || PAYMENT_METHODS.binance;
             const amtVal = amtInput ? Number(amtInput.value) : Number(state.depositAmount);
-            if (Number.isNaN(amtVal) || amtVal < 1) {
+
+            if (Number.isNaN(amtVal) || amtVal < activeMethod.minAmount) {
               const errBox = document.getElementById('trxid-error-box');
+              const errMsg =
+                activeMethod.currencyCode === 'BDT'
+                  ? 'Please enter a valid deposit amount of at least ' + activeMethod.minAmount + ' BDT.'
+                  : 'Please enter a valid deposit amount of at least $' + activeMethod.minAmount.toFixed(2) + '.';
               if (errBox) {
-                errBox.textContent = 'Please enter a valid deposit amount of at least $1.00.';
+                errBox.textContent = errMsg;
                 errBox.classList.remove('hidden');
               }
-              showToast('Enter a valid deposit amount ($1.00+).', 'error');
+              showToast(errMsg, 'error');
               return;
             }
 
@@ -1779,11 +1836,15 @@
               return;
             }
 
-            const activeMethod = PAYMENT_METHODS[state.depositMethod] || PAYMENT_METHODS.binance;
+            const formattedAmount =
+              activeMethod.currencyCode === 'BDT'
+                ? Math.round(amtVal) + ' BDT'
+                : '$' + amtVal.toFixed(2);
+
             state.submittedTrxSet.add(check.trxId);
             state.receipts.unshift({
               methodName: activeMethod.name,
-              amount: amtVal.toFixed(2),
+              displayAmount: formattedAmount,
               trxId: check.trxId,
             });
 
@@ -1791,7 +1852,7 @@
             renderHeaderBalance();
             renderReceipts();
             if (trxInput) trxInput.value = '';
-            showToast('TrxID ' + check.trxId + ' logged for review. Balance remains 0.00 $.');
+            showToast('TrxID ' + check.trxId + ' (' + formattedAmount + ') logged for review. Balance remains 0.00 $.');
           });
         }
 
